@@ -30,7 +30,9 @@ export default function SummarizeForm() {
     if (file) formData.append("file", file);
     formData.append("transcriptText", transcriptText);
     formData.append("prompt", prompt);
-
+    
+    // http://localhost:5000
+    // https://meeting-notes-summarizer-t8ti.onrender.com
     try {
       const res = await fetch("https://meeting-notes-summarizer-t8ti.onrender.com/api/summarize", {
         method: "POST",
@@ -123,6 +125,7 @@ export default function SummarizeForm() {
                 const recipients = emails.split(",").map((email) => email.trim());
 
                 try {
+                  // https://meeting-notes-summarizer-t8ti.onrender.com
                 const res = await fetch("https://meeting-notes-summarizer-t8ti.onrender.com/api/share", {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },

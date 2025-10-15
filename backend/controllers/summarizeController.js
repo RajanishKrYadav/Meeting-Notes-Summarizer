@@ -36,7 +36,8 @@ export const summarizeController = async (req, res) => {
 
     // Call Groq API for summarization
     const completion = await groq.chat.completions.create({
-      model: "llama3-8b-8192",
+      // model: "llama3-8b-8192",
+      model: "llama-3.1-8b-instant",
       messages: [
         { role: "system", content: `You are a professional summarizer. Read the provided text and create a clear, concise summary that captures the main ideas and key details. Avoid repetition and unnecessary examples. The summary should be easy to understand for a general audience.` },
         { role: "user", content: `Summarize everything in the text:\n\n${finalTranscript} Do the summarization to the point using the user prompt - ${prompt}` },

@@ -113,7 +113,7 @@ npm run dev
 
 ## Contact Author
 
-**Rajanish Yadav**
+**Rajanish Kumar Yadav**
 
 Email: rajanish2311@gmail.com  
 GitHub: [Profile](https://github.com/RajanishKrYadav)

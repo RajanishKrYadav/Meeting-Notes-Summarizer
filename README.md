@@ -2,7 +2,6 @@
 
 A smart, AI-powered tool to automatically summarize meeting notes, making it easier to review discussions, action items, and key decisions. Ideal for teams, professionals, and students who want concise and organized meeting summaries.
 
-Live Demo : [Link](https://meeting-notes-summarizer-lake.vercel.app/)
 
 ## Features
 
@@ -17,14 +16,13 @@ Live Demo : [Link](https://meeting-notes-summarizer-lake.vercel.app/)
 - **Backend**: Node.js 
 - **AI Interface**: Groq
 - **Frontend**: React.js and Tailwind CSS
-- **Deployment**: Vercel and Render
 
 ## Installation
 
 1. **Clone the repository**:
 
 ```bash
-git clone https://github.com/ravimani1001/Meeting-notes-summarizer.git
+git clone https://github.com/RajanishKrYadav/Meeting-notes-summarizer.git
 cd meeting-notes-summarizer
 ```
 
@@ -115,8 +113,8 @@ npm run dev
 
 ## Contact Author
 
-**Ravi Mani**
+**Rajanish Yadav**
 
-Email: inforavimani@gmail.com  
-GitHub: [Profile](https://github.com/ravimani1001)
+Email: rajanish2311@gmail.com  
+GitHub: [Profile](https://github.com/RajanishKrYadav)
 
